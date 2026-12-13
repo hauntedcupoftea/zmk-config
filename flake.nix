@@ -22,7 +22,7 @@
         board = "nice_nano_v2";
         shield = "lily58_%PART%";
 
-        zephyrDepsHash = "sha256-y30Odzj7vJ5/NXubd/pTsHWJNJqBN6vg7j0cnCGEwFE=";
+        zephyrDepsHash = "sha256-ZijRkEyeBeraqEv4dT4Rr9M97YKov591IHKW7WZtwj4=";
 
         meta = {
           description = "ZMK firmware";
